@@ -16,10 +16,12 @@
 # Author: Muyuan Shen <muyuan_shen@hust.edu.cn>
 
 
-from setuptools import setup
+from setuptools import setup, find_packages
 
 setup(
     name="ns3ai_gym_env",
     version="0.0.1",
     install_requires=["numpy", "gymnasium", "protobuf"],
+    packages=find_packages(),
+    py_modules=["messages_pb2"],
 )
